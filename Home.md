@@ -1,5 +1,5 @@
 Welcome to the AstroPlasma wiki!
-このWikiは[こちら](https://github.com/ryoyayamamoto/AstroPlasma/wiki)のWikiをまるまる移したものです。
+>このWikiは[こちら](https://github.com/ryoyayamamoto/AstroPlasma/wiki)のWikiをまるまる移したものです。
 
 ## wikiの書き方
 * wikiはマークアップ文で記述します。
